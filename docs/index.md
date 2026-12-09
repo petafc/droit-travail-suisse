@@ -9,7 +9,8 @@ Ce site rassemble, au même endroit et gratuitement, les **textes officiels** et
 
 | Je cherche… | Page |
 | --- | --- |
-| Le texte d'une loi (Code des obligations, loi sur le travail…) | [Lois fédérales](lois-federales.md) |
+| Le texte complet d'une loi ou d'une ordonnance, article par article | [Textes intégraux](textes/index.md) |
+| Les articles clés et les liens officiels | [Lois fédérales](lois-federales.md) |
 | Mes droits dans un hôtel, un restaurant ou un café | [CCNT (restauration)](ccnt-restauration.md) |
 | Le salaire minimum genevois, les prud'hommes, le domaine public | [Genève](geneve.md) |
 | Des décisions de justice sur des cas similaires | [Décisions de justice](jurisprudence.md) |

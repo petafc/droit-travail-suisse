@@ -34,6 +34,7 @@ theme:
     - navigation.footer
     - search.suggest
     - search.highlight
+    - toc.follow
     - content.action.edit
 
 plugins:
@@ -43,6 +44,7 @@ plugins:
 markdown_extensions:
   - admonition
   - attr_list
+  - footnotes
   - tables
   - toc:
       permalink: true
@@ -57,6 +59,83 @@ nav:
       - Genève: geneve.md
       - Décisions de justice: jurisprudence.md
       - Frontaliers et chômage: frontaliers.md
+  - Textes intégraux:
+      # BEGIN GENERATED TEXTS (written by scripts/import_laws.py, do not edit by hand)
+      - textes/index.md
+      - "Contrat de travail (Code des obligations)":
+        - "CO – Titre dixième : Du contrat de travail (art. 319 à 362)": textes/contrat-de-travail/rs-220.md
+        - "221.215.311 – LECCT": textes/contrat-de-travail/rs-221-215-311.md
+        - "221.215.324.1 – Ordonnance établissant un contrat-type de travail pour les éducateurs employés dans des…": textes/contrat-de-travail/rs-221-215-324-1.md
+        - "221.215.328.1 – Arrêté du Conseil fédéral établissant un contrat-type de travail pour les médecins-assi…": textes/contrat-de-travail/rs-221-215-328-1.md
+        - "221.215.328.4 – Arrêté du Conseil fédéral établissant un contrat-type de travail pour le personnel soig…": textes/contrat-de-travail/rs-221-215-328-4.md
+        - "221.215.328.6 – Arrêté du Conseil fédéral établissant un contrat-type de travail relatif aux prestation…": textes/contrat-de-travail/rs-221-215-328-6.md
+        - "221.215.329.2 – Ordonnance établissant un contrat-type de travail pour le personnel des laiteries": textes/contrat-de-travail/rs-221-215-329-2.md
+        - "221.215.329.3 – Ordonnance sur le contrat-type de travail pour les jardiniers privés": textes/contrat-de-travail/rs-221-215-329-3.md
+        - "221.215.329.4 – Ordonnance sur le contrat-type de travail pour les travailleurs de l'économie domestiqu…": textes/contrat-de-travail/rs-221-215-329-4.md
+        - "821.41 – Loi fédérale sur le travail dans les fabriques": textes/contrat-de-travail/rs-821-41.md
+        - "821.42 – Loi fédérale concernant l'Office fédéral de conciliation en matière de conflits collect…": textes/contrat-de-travail/rs-821-42.md
+        - "821.421 – Règlement d'exécution de la loi concernant l'Office fédéral de conciliation en matière…": textes/contrat-de-travail/rs-821-421.md
+      - "Protection des travailleurs":
+        - "822.11 – LTr": textes/protection-des-travailleurs/rs-822-11.md
+        - "822.14 – Loi fédérale sur l'information et la consultation des travailleurs dans les entreprises…": textes/protection-des-travailleurs/rs-822-14.md
+        - "822.21 – LDT": textes/protection-des-travailleurs/rs-822-21.md
+        - "822.31 – LTrD": textes/protection-des-travailleurs/rs-822-31.md
+        - "822.41 – LTN": textes/protection-des-travailleurs/rs-822-41.md
+        - "822.111 – OLT 1": textes/protection-des-travailleurs/rs-822-111.md
+        - "822.111.52 – Ordonnance du DEFR sur les activités dangereuses ou pénibles en cas de grossesse et de…": textes/protection-des-travailleurs/rs-822-111-52.md
+        - "822.112 – OLT 2": textes/protection-des-travailleurs/rs-822-112.md
+        - "822.112.1 – Ordonnance du DEFR concernant la désignation des gares et aéroports visés à l'art. 26a,…": textes/protection-des-travailleurs/rs-822-112-1.md
+        - "822.112.2 – Ordonnance du DEFR concernant la désignation des centres commerciaux répondant aux beso…": textes/protection-des-travailleurs/rs-822-112-2.md
+        - "822.113 – OLT 3": textes/protection-des-travailleurs/rs-822-113.md
+        - "822.114 – OLT 4": textes/protection-des-travailleurs/rs-822-114.md
+        - "822.115 – OLT 5": textes/protection-des-travailleurs/rs-822-115.md
+        - "822.115.2 – Ordonnance du DEFR sur les travaux dangereux pour les jeunes": textes/protection-des-travailleurs/rs-822-115-2.md
+        - "822.115.4 – Ordonnance du DEFR concernant les dérogations à l'interdiction du travail de nuit et du…": textes/protection-des-travailleurs/rs-822-115-4.md
+        - "822.116 – Ordonnance sur les qualifications des spécialistes de la sécurité au travail": textes/protection-des-travailleurs/rs-822-116.md
+        - "822.117 – OEmol-LTr": textes/protection-des-travailleurs/rs-822-117.md
+        - "822.211 – OLDT": textes/protection-des-travailleurs/rs-822-211.md
+        - "822.221 – OTR 1": textes/protection-des-travailleurs/rs-822-221.md
+        - "822.222 – OTR 2": textes/protection-des-travailleurs/rs-822-222.md
+        - "822.311 – OTrD": textes/protection-des-travailleurs/rs-822-311.md
+        - "822.321 – Ordonnance sur l'encouragement du travail à domicile": textes/protection-des-travailleurs/rs-822-321.md
+        - "822.411 – OTN": textes/protection-des-travailleurs/rs-822-411.md
+      - "Marché du travail, placement et détachement":
+        - "823.11 – LSE": textes/marche-du-travail/rs-823-11.md
+        - "823.20 – LDét": textes/marche-du-travail/rs-823-20.md
+        - "823.111 – OSE": textes/marche-du-travail/rs-823-111.md
+        - "823.113 – OEmol-LSE": textes/marche-du-travail/rs-823-113.md
+        - "823.201 – Odét": textes/marche-du-travail/rs-823-201.md
+      - "Égalité et protection des données":
+        - "151.1 – LEg": textes/egalite-et-donnees/rs-151-1.md
+        - "235.1 – LPD": textes/egalite-et-donnees/rs-235-1.md
+        - "235.11 – OPDo": textes/egalite-et-donnees/rs-235-11.md
+      - "Procédure (prud'hommes)":
+        - "272 – CPC": textes/procedure/rs-272.md
+      - "Assurances sociales liées au travail":
+        - "830.1 – LPGA": textes/assurances-sociales/rs-830-1.md
+        - "831.40 – LPP": textes/assurances-sociales/rs-831-40.md
+        - "831.441.1 – OPP 2": textes/assurances-sociales/rs-831-441-1.md
+        - "832.20 – LAA": textes/assurances-sociales/rs-832-20.md
+        - "832.30 – OPA": textes/assurances-sociales/rs-832-30.md
+        - "832.202 – OLAA": textes/assurances-sociales/rs-832-202.md
+        - "834.1 – LAPG": textes/assurances-sociales/rs-834-1.md
+        - "834.11 – OAPG": textes/assurances-sociales/rs-834-11.md
+        - "836.2 – LAFam": textes/assurances-sociales/rs-836-2.md
+        - "836.21 – OAFam": textes/assurances-sociales/rs-836-21.md
+        - "837.0 – LACI": textes/assurances-sociales/rs-837-0.md
+        - "837.02 – OACI": textes/assurances-sociales/rs-837-02.md
+        - "837.2 – LPtra": textes/assurances-sociales/rs-837-2.md
+        - "837.12 – Ordonnance concernant l'indemnisation des frais d'administration des caisses de chômage": textes/assurances-sociales/rs-837-12.md
+        - "837.21 – OPtra": textes/assurances-sociales/rs-837-21.md
+        - "837.022.531 – Ordonnance du DEFR sur le financement des mesures relatives au marché du travail": textes/assurances-sociales/rs-837-022-531.md
+        - "837.023.3 – Ordonnance sur l'indemnisation des cantons pour l'exécution de la loi sur l'assurance-c…": textes/assurances-sociales/rs-837-023-3.md
+        - "837.023.211 – Ordonnance du DEFR sur la bonification pour risque de responsabilité octroyée aux fonda…": textes/assurances-sociales/rs-837-023-211.md
+        - "837.023.212 – Ordonnance du DEFR sur la bonification pour risque de responsabilité octroyée aux cantons": textes/assurances-sociales/rs-837-023-212.md
+        - "837.056.2 – Ordonnance du DEFR concernant les tarifs de remboursement des frais occasionnés par la…": textes/assurances-sociales/rs-837-056-2.md
+        - "837.063.1 – OSI-AC": textes/assurances-sociales/rs-837-063-1.md
+        - "837.141 – OFAC": textes/assurances-sociales/rs-837-141.md
+        - "837.174 – Ordonnance sur la prévoyance professionnelle obligatoire des chômeurs": textes/assurances-sociales/rs-837-174.md
+      # END GENERATED TEXTS
   - Fiches pratiques:
       - Licenciement: fiches/licenciement.md
       - Heures supplémentaires et repos: fiches/heures-sup.md

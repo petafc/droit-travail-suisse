@@ -1,9 +1,14 @@
-# Build the MkDocs site and publish it to the gh-pages branch on every push to main
-name: Deploy site
+# Builds the site and publishes it on GitHub Pages.
+# - On every push to main: build and publish.
+# - On the 1st of each month (and on demand): refresh the law texts from
+#   Fedlex, save them in the repository, then build and publish.
+name: Build and deploy
 
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17 3 1 * *"   # 03:17 UTC on the 1st of every month
   workflow_dispatch:
 
 permissions:
@@ -13,16 +18,34 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Build and deploy to GitHub Pages
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Refresh law texts from Fedlex
+        if: github.event_name != 'push'
+        run: python scripts/import_laws.py
+
+      - name: Save refreshed texts in the repository
+        if: github.event_name != 'push'
+        run: |
+          git add docs/textes data mkdocs.yml
+          if git diff --cached --quiet; then
+            echo "No change in the law texts."
+          else
+            git commit -m "Update law texts from Fedlex"
+            git push
+          fi
+
+      - name: Build and publish the site
         run: mkdocs gh-deploy --force --strict

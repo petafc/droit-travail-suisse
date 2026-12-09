@@ -1,0 +1,71 @@
+# Texts imported automatically from Fedlex (official publication of federal law).
+#
+# Three ways to select texts (they are combined, duplicates are removed):
+#   - "taxonomy": branches of the official classification of federal law
+#     (Fedlex "legal taxonomy" IDs). Every act IN FORCE classified in the
+#     branch is imported, including the most recent ones.
+#   - "prefixes": every act IN FORCE whose RS number starts with the prefix.
+#   - "acts": single acts, by RS number ("sr") or by Fedlex address ("eli").
+#     "section" keeps only one part of a very large act.
+#
+# After editing this file, run:  python scripts/import_laws.py --list
+
+language: fr
+
+categories:
+  - title: "Contrat de travail (Code des obligations)"
+    slug: contrat-de-travail
+    acts:
+      - sr: "220"
+        section: "part_2/tit_10"
+        label: "CO – Titre dixième : Du contrat de travail (art. 319 à 362)"
+    taxonomy:
+      - 5877         # CO, complementary provisions: employment contract (RS 221.215)
+      - 9856         # Employment contract, collective disputes (RS 821)
+    prefixes:
+      - "221.215."
+      - "821."
+
+  - title: "Protection des travailleurs"
+    slug: protection-des-travailleurs
+    taxonomy:
+      - 9882         # Protection of workers (RS 822)
+    prefixes:
+      - "822."
+
+  - title: "Marché du travail, placement et détachement"
+    slug: marche-du-travail
+    taxonomy:
+      - 9936         # Labour market (RS 823)
+    prefixes:
+      - "823."
+
+  - title: "Égalité et protection des données"
+    slug: egalite-et-donnees
+    acts:
+      - sr: "151.1"                                          # LEg - gender equality
+      - eli: "https://fedlex.data.admin.ch/eli/cc/2022/491"  # LPD (RS 235.1) - data protection
+      - eli: "https://fedlex.data.admin.ch/eli/cc/2022/568"  # OPDo (RS 235.11)
+
+  - title: "Procédure (prud'hommes)"
+    slug: procedure
+    acts:
+      - sr: "272"        # CPC - civil procedure
+
+  - title: "Assurances sociales liées au travail"
+    slug: assurances-sociales
+    taxonomy:
+      - 10281            # Unemployment insurance (RS 837)
+    prefixes:
+      - "837."
+    acts:
+      - sr: "830.1"      # LPGA - general part of social insurance law
+      - sr: "832.20"     # LAA - accident insurance
+      - sr: "832.202"    # OLAA
+      - sr: "832.30"     # OPA - prevention of occupational accidents
+      - sr: "834.1"      # LAPG - maternity and loss of earnings
+      - sr: "834.11"     # RAPG
+      - sr: "831.40"     # LPP - occupational pensions
+      - sr: "831.441.1"  # OPP 2
+      - sr: "836.2"      # LAFam - family allowances
+      - sr: "836.21"     # OAFam
